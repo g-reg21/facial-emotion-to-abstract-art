@@ -1,0 +1,6 @@
+mediapipe==0.10.21
+PyQt5==5.15.11
+numpy==1.26.4
+opencv-python==4.12.0.88
+matplotlib==3.10.6
+cvxopt==1.3.2
