@@ -45,7 +45,7 @@ Pinned dependencies (see [`requirements.txt`](requirements.txt)):
 ## Installation
 
 ```bash
-git clone https://github.com/gabrieleregolini-oss/facial-emotion-to-abstract-art.git
+git clone https://github.com/g-reg21/facial-emotion-to-abstract-art.git
 cd facial-emotion-to-abstract-art
 
 python -m venv venv
